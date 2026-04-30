@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>China Wellness Journey | 中国健康旅行</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#hero" aria-label="China Wellness Journey Home">
+        <span class="brand-mark">康</span>
+        <span>
+          <strong data-i18n="brand">华旅康行</strong>
+          <small>China Wellness Journey</small>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="#purpose" data-i18n="navPurpose">宗旨</a>
+        <a href="#services" data-i18n="navServices">服务</a>
+        <a href="#journey" data-i18n="navJourney">行程</a>
+        <a href="#contact" data-i18n="navContact">咨询</a>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" type="button" data-lang="zh">中文</button>
+        <button class="lang-btn" type="button" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section-shell">
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="eyebrow">面向外国人的中国健康旅行定制服务</p>
+        <h1 data-i18n="heroTitle">把中国文化旅行与高品质体检，安排成一次安心、舒适、有温度的旅程。</h1>
+        <p class="hero-copy" data-i18n="heroCopy">我们为国际客人设计一站式中国健康旅行方案：入境接待、城市深度游、三甲医院/高端体检中心预约、翻译陪同、康养休闲与后续健康报告解读。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#contact" data-i18n="ctaPrimary">获取定制方案</a>
+          <a class="btn ghost" href="#services" data-i18n="ctaSecondary">查看服务内容</a>
+        </div>
+        <div class="trust-row" aria-label="Highlights">
+          <div><strong>24/7</strong><span data-i18n="trust1">双语支持</span></div>
+          <div><strong>3A+</strong><span data-i18n="trust2">优选医疗资源</span></div>
+          <div><strong>1:1</strong><span data-i18n="trust3">专属行程顾问</span></div>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Sample itinerary card">
+        <div class="card-topline">
+          <span data-i18n="samplePlan">示例方案</span>
+          <span class="pill">Guangzhou-Shenzhen-Foshan</span>
+        </div>
+        <div class="route-map">
+          <span></span><span></span><span></span>
+        </div>
+        <h2 data-i18n="cardTitle">7天中国健康旅行</h2>
+        <ul>
+          <li data-i18n="cardItem1">机场礼宾接送与酒店入住</li>
+          <li data-i18n="cardItem2">城市文化游与特色餐饮体验</li>
+          <li data-i18n="cardItem3">全面体检、影像筛查与医生解读</li>
+          <li data-i18n="cardItem4">中医理疗/温泉康养放松</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="purpose" class="purpose section-shell reveal">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="purposeEyebrow">我们的宗旨</p>
+        <h2 data-i18n="purposeTitle">让每一位来华客人既看见中国，也看见更好的自己。</h2>
+      </div>
+      <p class="large-text" data-i18n="purposeText">我们相信健康旅行不只是“旅游+体检”的组合，而是跨文化信任、专业医疗协作与高品质旅程体验的融合。我们以安全、透明、尊重隐私和个性化为原则，帮助外国朋友轻松完成中国之旅与健康管理。</p>
+    </section>
+
+    <section id="services" class="services section-shell reveal">
+      <div class="section-heading center">
+        <p class="eyebrow" data-i18n="servicesEyebrow">服务内容</p>
+        <h2 data-i18n="servicesTitle">旅行体验 + 健康体检，一站式安排</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="icon">TR</span>
+          <h3 data-i18n="service1Title">中国旅行定制</h3>
+          <p data-i18n="service1Text">根据客人的兴趣、身体状况、预算与停留时间，定制北京、上海、杭州、成都、西安等城市文化、美食、自然与商务路线。</p>
+        </article>
+        <article class="service-card featured">
+          <span class="icon">HC</span>
+          <h3 data-i18n="service2Title">高端体检预约</h3>
+          <p data-i18n="service2Text">协助预约优质医院或体检中心，涵盖基础体检、肿瘤筛查、心脑血管评估、影像检查、基因检测等可选项目。</p>
+        </article>
+        <article class="service-card">
+          <span class="icon">BI</span>
+          <h3 data-i18n="service3Title">双语陪同翻译</h3>
+          <p data-i18n="service3Text">提供中英双语顾问、医疗口译、报告说明与行程沟通，减少语言障碍，让客人在中国更安心。</p>
+        </article>
+        <article class="service-card">
+          <span class="icon">CS</span>
+          <h3 data-i18n="service4Title">礼宾与生活服务</h3>
+          <p data-i18n="service4Text">包含签证材料建议、机场接送、酒店推荐、餐饮安排、支付协助、紧急联络与本地生活支持。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="journey" class="journey section-shell reveal">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="journeyEyebrow">服务流程</p>
+        <h2 data-i18n="journeyTitle">从咨询到回国后的健康跟进，全程清晰可控</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><b>01</b><h3 data-i18n="step1Title">需求沟通</h3><p data-i18n="step1Text">了解旅行偏好、健康关注点、日期与预算。</p></div>
+        <div class="step"><b>02</b><h3 data-i18n="step2Title">方案制定</h3><p data-i18n="step2Text">输出城市路线、体检项目、报价与注意事项。</p></div>
+        <div class="step"><b>03</b><h3 data-i18n="step3Title">抵达执行</h3><p data-i18n="step3Text">接送、入住、游览、体检与翻译陪同。</p></div>
+        <div class="step"><b>04</b><h3 data-i18n="step4Title">报告跟进</h3><p data-i18n="step4Text">协助获取体检报告，安排解读与后续建议。</p></div>
+      </div>
+    </section>
+
+    <section class="packages section-shell reveal" aria-label="Package examples">
+      <div class="package-card">
+        <h3 data-i18n="package1Title">轻享健康游</h3>
+        <p data-i18n="package1Text">3-4天，适合短停客人：城市精华游 + 基础体检。</p>
+      </div>
+      <div class="package-card dark">
+        <h3 data-i18n="package2Title">深度康养游</h3>
+        <p data-i18n="package2Text">7-10天，适合家庭与高端客人：多城市旅行 + 全面筛查 + 康养休闲。</p>
+      </div>
+      <div class="package-card">
+        <h3 data-i18n="package3Title">商务健康行</h3>
+        <p data-i18n="package3Text">适合商务人士：会议行程协调 + 高效体检 + 私密接待。</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-shell reveal">
+      <div>
+        <p class="eyebrow" data-i18n="contactEyebrow">开始定制</p>
+        <h2 data-i18n="contactTitle">告诉我们您的旅行时间与健康需求</h2>
+        <p data-i18n="contactText">我们将在24小时内回复初步建议。此网站为展示页，正式医疗服务以合作机构确认信息为准。</p>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <label>
+          <span data-i18n="formName">姓名</span>
+          <input type="text" name="name" placeholder="Name" required />
+        </label>
+        <label>
+          <span data-i18n="formEmail">邮箱</span>
+          <input type="email" name="email" placeholder="email@example.com" required />
+        </label>
+        <label>
+          <span data-i18n="formNeed">需求</span>
+          <textarea name="message" rows="4" placeholder="Travel dates, city interests, health check needs..."></textarea>
+        </label>
+        <button class="btn primary full" type="submit" data-i18n="formButton">提交咨询</button>
+        <p class="form-note" id="formNote" data-i18n="formNote">提交后会显示确认提示。</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 China Wellness Journey. <span data-i18n="footerText">专业、透明、安心的中国健康旅行服务。</span></p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
